@@ -8,7 +8,7 @@ plugins {
 android {
     namespace = "com.example.flutter_interview_demo"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    ndkVersion = "27.0.12077973"     // ← add this line
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
